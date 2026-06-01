@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.log
+
+# Keep assets/products and store.db in Git for BotHost deployment.
